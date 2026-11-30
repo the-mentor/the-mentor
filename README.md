@@ -23,7 +23,7 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
   - Run a coding agent like claude-code in a micro VM sandbox
 - [seregonwar/PBS-Payload](https://github.com/seregonwar/PBS-Payload) (2 weeks ago)
   - Playstation Broadcast Stream payload and browser viewer
-- [the-mentor/homeassistant-addons](https://github.com/the-mentor/homeassistant-addons) (3 weeks ago)
+- [the-mentor/homeassistant-addons](https://github.com/the-mentor/homeassistant-addons) (4 weeks ago)
   - 
 - [the-mentor/no-ai-attribution](https://github.com/the-mentor/no-ai-attribution) (1 month ago)
   - Hook plugin for Claude Code, Codex CLI, Copilot CLI, and Qoder that blocks AI attribution (Co-Authored-By trailers, &#34;Generated with&#34; footers) in git commits, PRs, and issues.
@@ -42,9 +42,9 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/releases.svg" alt="Recent releases">
 
 
-- [terrateamio/action](https://github.com/terrateamio/action) ([v1.3.10](https://github.com/terrateamio/action/releases/tag/v1.3.10), 5 days ago)
+- [terrateamio/action](https://github.com/terrateamio/action) ([v1.3.10](https://github.com/terrateamio/action/releases/tag/v1.3.10), 6 days ago)
   - Terrateam Action
-- [kagent-dev/kagent](https://github.com/kagent-dev/kagent) ([v0.10.7](https://github.com/kagent-dev/kagent/releases/tag/v0.10.7), 6 days ago)
+- [kagent-dev/kagent](https://github.com/kagent-dev/kagent) ([v0.10.7](https://github.com/kagent-dev/kagent/releases/tag/v0.10.7), 1 week ago)
   - Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord
 - [the-mentor/cbox](https://github.com/the-mentor/cbox) ([v0.1.31](https://github.com/the-mentor/cbox/releases/tag/v0.1.31), 1 week ago)
   - Run a coding agent like claude-code in a micro VM sandbox
@@ -56,13 +56,13 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/stars.svg" alt="Recent starred projects">
 
 
-- [xcl-dev/xcl](https://github.com/xcl-dev/xcl) (8872)
+- [xcl-dev/xcl](https://github.com/xcl-dev/xcl) (8884)
   - Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL
-- [seregonwar/PBS-Payload](https://github.com/seregonwar/PBS-Payload) (49)
+- [seregonwar/PBS-Payload](https://github.com/seregonwar/PBS-Payload) (50)
   - Playstation Broadcast Stream payload and browser viewer
-- [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) (1513)
+- [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) (1519)
   - Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.
-- [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton) (2814)
+- [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton) (2815)
   - Steam Play for macOS
 - [idanbenzvi/abc-letter-quest](https://github.com/idanbenzvi/abc-letter-quest) (1)
   - A 3D phonics/flight game — collect letters, fly an albatross, learn the ABCs
