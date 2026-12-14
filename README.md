@@ -21,7 +21,7 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 
 - [the-mentor/cbox](https://github.com/the-mentor/cbox) (1 week ago)
   - Run a coding agent like claude-code in a micro VM sandbox
-- [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) (1 week ago)
+- [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) (2 weeks ago)
   - Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
 - [seregonwar/PBS-Payload](https://github.com/seregonwar/PBS-Payload) (1 month ago)
   - Playstation Broadcast Stream payload and browser viewer
@@ -42,11 +42,11 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/releases.svg" alt="Recent releases">
 
 
-- [kagent-dev/kagent](https://github.com/kagent-dev/kagent) ([v1.0.2](https://github.com/kagent-dev/kagent/releases/tag/v1.0.2), 2 days ago)
+- [kagent-dev/kagent](https://github.com/kagent-dev/kagent) ([v1.0.2](https://github.com/kagent-dev/kagent/releases/tag/v1.0.2), 3 days ago)
   - Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord
-- [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) ([v0.25.0](https://github.com/omnigent-ai/omnigent/releases/tag/v0.25.0), 4 days ago)
+- [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) ([v0.25.0](https://github.com/omnigent-ai/omnigent/releases/tag/v0.25.0), 5 days ago)
   - Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
-- [terrateamio/action](https://github.com/terrateamio/action) ([v1.3.12](https://github.com/terrateamio/action/releases/tag/v1.3.12), 5 days ago)
+- [terrateamio/action](https://github.com/terrateamio/action) ([v1.3.12](https://github.com/terrateamio/action/releases/tag/v1.3.12), 6 days ago)
   - Terrateam Action
 - [the-mentor/cbox](https://github.com/the-mentor/cbox) ([v0.1.32](https://github.com/the-mentor/cbox/releases/tag/v0.1.32), 1 week ago)
   - Run a coding agent like claude-code in a micro VM sandbox
@@ -56,13 +56,13 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/stars.svg" alt="Recent starred projects">
 
 
-- [mr-Native/PSWloader](https://github.com/mr-Native/PSWloader) (395)
+- [mr-Native/PSWloader](https://github.com/mr-Native/PSWloader) (397)
   - Native Windows 11 on PS5
 - [seregonwar/PBS-Payload](https://github.com/seregonwar/PBS-Payload) (53)
   - Playstation Broadcast Stream payload and browser viewer
-- [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) (1772)
+- [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) (1776)
   - Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.
-- [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton) (3009)
+- [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton) (3016)
   - Steam Play for macOS
 - [idanbenzvi/abc-letter-quest](https://github.com/idanbenzvi/abc-letter-quest) (1)
   - A 3D phonics/flight game — collect letters, fly an albatross, learn the ABCs
