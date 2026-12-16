@@ -19,7 +19,7 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/contributions.svg" alt="Recent project contributions">
 
 
-- [the-mentor/cbox](https://github.com/the-mentor/cbox) (today)
+- [the-mentor/cbox](https://github.com/the-mentor/cbox) (1 day ago)
   - Run a coding agent like claude-code in a micro VM sandbox
 - [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) (2 weeks ago)
   - Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
@@ -33,20 +33,20 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/pulls.svg" alt="Recent pull requests">
 
 
-- [chore(deps): update oh-my-posh to v33.4.2](https://github.com/the-mentor/cbox/pull/198) on [the-mentor/cbox](https://github.com/the-mentor/cbox) (today)
+- [chore(deps): upgrade agentgateway to v1.8.1](https://github.com/the-mentor/cbox/pull/200) on [the-mentor/cbox](https://github.com/the-mentor/cbox) (today)
+- [chore(deps): update oh-my-posh to v33.4.2](https://github.com/the-mentor/cbox/pull/198) on [the-mentor/cbox](https://github.com/the-mentor/cbox) (1 day ago)
 - [fix(sandbox): wire GitHub clone credentials before exec-model workspace clones](https://github.com/omnigent-ai/omnigent/pull/15426) on [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) (2 weeks ago)
 - [feat(cbox): run the image&#39;s sandbox-agent by default, falling back to claude](https://github.com/the-mentor/cbox/pull/173) on [the-mentor/cbox](https://github.com/the-mentor/cbox) (3 weeks ago)
 - [Pin actions/upload-artifact to a commit SHA](https://github.com/seregonwar/PBS-Payload/pull/14) on [seregonwar/PBS-Payload](https://github.com/seregonwar/PBS-Payload) (1 month ago)
-- [feat(daytona): route sandbox traffic through DAYTONA_OUTBOUND_PROXY_URL](https://github.com/omnigent-ai/omnigent/pull/13751) on [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) (1 month ago)
 
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/releases.svg" alt="Recent releases">
 
 
-- [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) ([v0.26.0](https://github.com/omnigent-ai/omnigent/releases/tag/v0.26.0), today)
+- [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) ([v0.26.0](https://github.com/omnigent-ai/omnigent/releases/tag/v0.26.0), 1 day ago)
   - Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
-- [kagent-dev/kagent](https://github.com/kagent-dev/kagent) ([v1.1.0-beta2](https://github.com/kagent-dev/kagent/releases/tag/v1.1.0-beta2), 1 day ago)
+- [kagent-dev/kagent](https://github.com/kagent-dev/kagent) ([v1.1.0-beta2](https://github.com/kagent-dev/kagent/releases/tag/v1.1.0-beta2), 2 days ago)
   - Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord
-- [terrateamio/action](https://github.com/terrateamio/action) ([v1.3.14](https://github.com/terrateamio/action/releases/tag/v1.3.14), 1 day ago)
+- [terrateamio/action](https://github.com/terrateamio/action) ([v1.3.14](https://github.com/terrateamio/action/releases/tag/v1.3.14), 2 days ago)
   - Terrateam Action
 - [the-mentor/cbox](https://github.com/the-mentor/cbox) ([v0.1.32](https://github.com/the-mentor/cbox/releases/tag/v0.1.32), 2 weeks ago)
   - Run a coding agent like claude-code in a micro VM sandbox
@@ -56,13 +56,13 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/stars.svg" alt="Recent starred projects">
 
 
-- [mr-Native/PSWloader](https://github.com/mr-Native/PSWloader) (407)
+- [mr-Native/PSWloader](https://github.com/mr-Native/PSWloader) (409)
   - Native Windows 11 on PS5
 - [seregonwar/PBS-Payload](https://github.com/seregonwar/PBS-Payload) (53)
   - Playstation Broadcast Stream payload and browser viewer
-- [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) (1785)
+- [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) (1788)
   - Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.
-- [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton) (3032)
+- [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton) (3036)
   - Steam Play for macOS
 - [idanbenzvi/abc-letter-quest](https://github.com/idanbenzvi/abc-letter-quest) (1)
   - A 3D phonics/flight game — collect letters, fly an albatross, learn the ABCs
