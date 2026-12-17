@@ -42,10 +42,10 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/releases.svg" alt="Recent releases">
 
 
+- [kagent-dev/kagent](https://github.com/kagent-dev/kagent) ([v1.1.0-rc1](https://github.com/kagent-dev/kagent/releases/tag/v1.1.0-rc1), today)
+  - Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord
 - [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) ([v0.26.0](https://github.com/omnigent-ai/omnigent/releases/tag/v0.26.0), 2 days ago)
   - Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
-- [kagent-dev/kagent](https://github.com/kagent-dev/kagent) ([v1.1.0-beta2](https://github.com/kagent-dev/kagent/releases/tag/v1.1.0-beta2), 3 days ago)
-  - Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord
 - [terrateamio/action](https://github.com/terrateamio/action) ([v1.3.14](https://github.com/terrateamio/action/releases/tag/v1.3.14), 3 days ago)
   - Terrateam Action
 - [the-mentor/cbox](https://github.com/the-mentor/cbox) ([v0.1.32](https://github.com/the-mentor/cbox/releases/tag/v0.1.32), 2 weeks ago)
@@ -56,15 +56,15 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/stars.svg" alt="Recent starred projects">
 
 
+- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2543)
+  - A Home Assistant Integration for Bambu Lab Printers
 - [mr-Native/PSWloader](https://github.com/mr-Native/PSWloader) (410)
   - Native Windows 11 on PS5
 - [seregonwar/PBS-Payload](https://github.com/seregonwar/PBS-Payload) (53)
   - Playstation Broadcast Stream payload and browser viewer
-- [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) (1799)
+- [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) (1800)
   - Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.
-- [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton) (3041)
+- [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton) (3045)
   - Steam Play for macOS
-- [idanbenzvi/abc-letter-quest](https://github.com/idanbenzvi/abc-letter-quest) (1)
-  - A 3D phonics/flight game — collect letters, fly an albatross, learn the ABCs
 
 
