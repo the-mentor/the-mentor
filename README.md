@@ -42,7 +42,7 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/releases.svg" alt="Recent releases">
 
 
-- [kagent-dev/kagent](https://github.com/kagent-dev/kagent) ([v1.1.0-rc1](https://github.com/kagent-dev/kagent/releases/tag/v1.1.0-rc1), 1 day ago)
+- [kagent-dev/kagent](https://github.com/kagent-dev/kagent) ([v1.1.0](https://github.com/kagent-dev/kagent/releases/tag/v1.1.0), today)
   - Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord
 - [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) ([v0.26.0](https://github.com/omnigent-ai/omnigent/releases/tag/v0.26.0), 3 days ago)
   - Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
@@ -58,13 +58,13 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 
 - [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2545)
   - A Home Assistant Integration for Bambu Lab Printers
-- [mr-Native/PSWloader](https://github.com/mr-Native/PSWloader) (410)
+- [mr-Native/PSWloader](https://github.com/mr-Native/PSWloader) (411)
   - Native Windows 11 on PS5
 - [seregonwar/PBS-Payload](https://github.com/seregonwar/PBS-Payload) (53)
   - Playstation Broadcast Stream payload and browser viewer
-- [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) (1803)
+- [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) (1806)
   - Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.
-- [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton) (3049)
+- [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton) (3050)
   - Steam Play for macOS
 
 
