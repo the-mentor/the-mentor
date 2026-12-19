@@ -56,15 +56,15 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/stars.svg" alt="Recent starred projects">
 
 
-- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2547)
+- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2548)
   - A Home Assistant Integration for Bambu Lab Printers
 - [mr-Native/PSWloader](https://github.com/mr-Native/PSWloader) (413)
   - Native Windows 11 on PS5
 - [seregonwar/PBS-Payload](https://github.com/seregonwar/PBS-Payload) (53)
   - Playstation Broadcast Stream payload and browser viewer
-- [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) (1809)
+- [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) (1813)
   - Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.
-- [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton) (3053)
+- [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton) (3054)
   - Steam Play for macOS
 
 
