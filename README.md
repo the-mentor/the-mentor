@@ -64,7 +64,7 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
   - Playstation Broadcast Stream payload and browser viewer
 - [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) (1819)
   - Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.
-- [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton) (3055)
+- [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton) (3056)
   - Steam Play for macOS
 
 
