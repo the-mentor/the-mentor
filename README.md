@@ -62,9 +62,9 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
   - Native Windows 11 on PS5
 - [seregonwar/PBS-Payload](https://github.com/seregonwar/PBS-Payload) (53)
   - Playstation Broadcast Stream payload and browser viewer
-- [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) (1820)
+- [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) (1822)
   - Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.
-- [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton) (3058)
+- [NotProtonNot/NotProton](https://github.com/NotProtonNot/NotProton) (3061)
   - Steam Play for macOS
 
 
