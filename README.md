@@ -42,10 +42,10 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/releases.svg" alt="Recent releases">
 
 
+- [kagent-dev/kagent](https://github.com/kagent-dev/kagent) ([v1.0.3](https://github.com/kagent-dev/kagent/releases/tag/v1.0.3), today)
+  - Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord
 - [the-mentor/no-ai-attribution](https://github.com/the-mentor/no-ai-attribution) ([v0.2.13](https://github.com/the-mentor/no-ai-attribution/releases/tag/v0.2.13), 1 day ago)
   - Hook plugin for Claude Code, Codex CLI, Copilot CLI, and Qoder that blocks AI attribution (Co-Authored-By trailers, &#34;Generated with&#34; footers) in git commits, PRs, and issues.
-- [kagent-dev/kagent](https://github.com/kagent-dev/kagent) ([v1.1.0](https://github.com/kagent-dev/kagent/releases/tag/v1.1.0), 3 days ago)
-  - Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord
 - [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) ([v0.26.0](https://github.com/omnigent-ai/omnigent/releases/tag/v0.26.0), 6 days ago)
   - Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
 - [terrateamio/action](https://github.com/terrateamio/action) ([v1.3.14](https://github.com/terrateamio/action/releases/tag/v1.3.14), 1 week ago)
@@ -56,15 +56,15 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/stars.svg" alt="Recent starred projects">
 
 
-- [mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) (203)
+- [mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) (222)
   - Independent NX2 emulator built from scratch for PS5. NOT a fork of Lichii or any Yuzu-derived project.
-- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2550)
+- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2552)
   - A Home Assistant Integration for Bambu Lab Printers
-- [mr-Native/PSWloader](https://github.com/mr-Native/PSWloader) (414)
+- [mr-Native/PSWloader](https://github.com/mr-Native/PSWloader) (416)
   - Native Windows 11 on PS5
 - [seregonwar/PBS-Payload](https://github.com/seregonwar/PBS-Payload) (53)
   - Playstation Broadcast Stream payload and browser viewer
-- [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) (1833)
+- [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) (1840)
   - Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.
 
 
