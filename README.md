@@ -19,6 +19,8 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/contributions.svg" alt="Recent project contributions">
 
 
+- [the-mentor/homeassistant-addons](https://github.com/the-mentor/homeassistant-addons) (today)
+  - 
 - [the-mentor/no-ai-attribution](https://github.com/the-mentor/no-ai-attribution) (1 day ago)
   - Hook plugin for Claude Code, Codex CLI, Copilot CLI, and Qoder that blocks AI attribution (Co-Authored-By trailers, &#34;Generated with&#34; footers) in git commits, PRs, and issues.
 - [the-mentor/cbox](https://github.com/the-mentor/cbox) (6 days ago)
@@ -27,8 +29,6 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
   - Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
 - [seregonwar/PBS-Payload](https://github.com/seregonwar/PBS-Payload) (1 month ago)
   - Playstation Broadcast Stream payload and browser viewer
-- [the-mentor/homeassistant-addons](https://github.com/the-mentor/homeassistant-addons) (1 month ago)
-  - 
 
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/pulls.svg" alt="Recent pull requests">
 
@@ -56,7 +56,7 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/stars.svg" alt="Recent starred projects">
 
 
-- [mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) (189)
+- [mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) (203)
   - Independent NX2 emulator built from scratch for PS5. NOT a fork of Lichii or any Yuzu-derived project.
 - [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2550)
   - A Home Assistant Integration for Bambu Lab Printers
