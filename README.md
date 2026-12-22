@@ -56,15 +56,15 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/stars.svg" alt="Recent starred projects">
 
 
-- [mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) (238)
+- [sagy101/celbound](https://github.com/sagy101/celbound) (1)
+  - A self-hosted anime watchlist for one viewer. Track your progress, find where to watch your next episode across streaming services and sites you add, and discover new favorites with personalized recommendations.
+- [seregonwar/PBS-Public-Issues-Tracker](https://github.com/seregonwar/PBS-Public-Issues-Tracker) (3)
+  - 
+- [mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) (249)
   - Independent NX2 emulator built from scratch for PS5. NOT a fork of Lichii or any Yuzu-derived project.
-- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2556)
+- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2558)
   - A Home Assistant Integration for Bambu Lab Printers
-- [mr-Native/PSWloader](https://github.com/mr-Native/PSWloader) (435)
+- [mr-Native/PSWloader](https://github.com/mr-Native/PSWloader) (451)
   - Native Windows 11 on PS5
-- [seregonwar/PBS-Payload](https://github.com/seregonwar/PBS-Payload) (53)
-  - Playstation Broadcast Stream payload and browser viewer
-- [phantomptr/ps5upload](https://github.com/phantomptr/ps5upload) (1848)
-  - Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.
 
 
