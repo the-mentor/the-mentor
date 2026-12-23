@@ -33,11 +33,11 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/pulls.svg" alt="Recent pull requests">
 
 
+- [feat(web): search GitHub by name in the sandbox repository picker](https://github.com/omnigent-ai/omnigent/pull/19244) on [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) (today)
 - [fix: pass only identity env vars from the command to git var](https://github.com/the-mentor/no-ai-attribution/pull/42) on [the-mentor/no-ai-attribution](https://github.com/the-mentor/no-ai-attribution) (3 days ago)
 - [chore(deps): upgrade agentgateway to v1.8.1](https://github.com/the-mentor/cbox/pull/200) on [the-mentor/cbox](https://github.com/the-mentor/cbox) (1 week ago)
 - [chore(deps): update oh-my-posh to v33.4.2](https://github.com/the-mentor/cbox/pull/198) on [the-mentor/cbox](https://github.com/the-mentor/cbox) (1 week ago)
 - [fix(sandbox): wire GitHub clone credentials before exec-model workspace clones](https://github.com/omnigent-ai/omnigent/pull/15426) on [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) (3 weeks ago)
-- [feat(cbox): run the image&#39;s sandbox-agent by default, falling back to claude](https://github.com/the-mentor/cbox/pull/173) on [the-mentor/cbox](https://github.com/the-mentor/cbox) (1 month ago)
 
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/releases.svg" alt="Recent releases">
 
@@ -60,11 +60,11 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
   - A self-hosted anime watchlist for one viewer. Track your progress, find where to watch your next episode across streaming services and sites you add, and discover new favorites with personalized recommendations.
 - [seregonwar/PBS-Public-Issues-Tracker](https://github.com/seregonwar/PBS-Public-Issues-Tracker) (3)
   - 
-- [mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) (271)
+- [mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) (279)
   - Independent NX2 emulator built from scratch for PS5. NOT a fork of Lichii or any Yuzu-derived project.
-- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2559)
+- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2562)
   - A Home Assistant Integration for Bambu Lab Printers
-- [mr-Native/PSWloader](https://github.com/mr-Native/PSWloader) (470)
+- [mr-Native/PSWloader](https://github.com/mr-Native/PSWloader) (474)
   - Native Windows 11 on PS5
 
 
