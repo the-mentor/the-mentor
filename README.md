@@ -60,11 +60,11 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
   - A self-hosted anime watchlist for one viewer. Track your progress, find where to watch your next episode across streaming services and sites you add, and discover new favorites with personalized recommendations.
 - [seregonwar/PBS-Public-Issues-Tracker](https://github.com/seregonwar/PBS-Public-Issues-Tracker) (3)
   - 
-- [mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) (312)
+- [mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) (313)
   - Independent NX2 emulator built from scratch for PS5. NOT a fork of Lichii or any Yuzu-derived project.
-- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2579)
+- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2581)
   - A Home Assistant Integration for Bambu Lab Printers
-- [mr-Native/PSWloader](https://github.com/mr-Native/PSWloader) (504)
+- [mr-Native/PSWloader](https://github.com/mr-Native/PSWloader) (507)
   - Native Windows 11 on PS5
 
 
