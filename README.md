@@ -42,10 +42,10 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/releases.svg" alt="Recent releases">
 
 
+- [terrateamio/action](https://github.com/terrateamio/action) ([v1.3.17](https://github.com/terrateamio/action/releases/tag/v1.3.17), today)
+  - Terrateam Action
 - [kagent-dev/kagent](https://github.com/kagent-dev/kagent) ([v1.1.1](https://github.com/kagent-dev/kagent/releases/tag/v1.1.1), 6 days ago)
   - Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord
-- [terrateamio/action](https://github.com/terrateamio/action) ([v1.3.16](https://github.com/terrateamio/action/releases/tag/v1.3.16), 6 days ago)
-  - Terrateam Action
 - [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) ([v0.27.0](https://github.com/omnigent-ai/omnigent/releases/tag/v0.27.0), 6 days ago)
   - Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
 - [the-mentor/no-ai-attribution](https://github.com/the-mentor/no-ai-attribution) ([v0.2.13](https://github.com/the-mentor/no-ai-attribution/releases/tag/v0.2.13), 1 week ago)
@@ -56,15 +56,15 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/stars.svg" alt="Recent starred projects">
 
 
-- [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) (11179)
+- [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) (11190)
   - A native macOS launcher built for productivity. Fast, lightweight, and open source.
 - [sagy101/celbound](https://github.com/sagy101/celbound) (1)
   - A self-hosted anime watchlist for one viewer. Track your progress, find where to watch your next episode across streaming services and sites you add, and discover new favorites with personalized recommendations.
 - [seregonwar/PBS-Public-Issues-Tracker](https://github.com/seregonwar/PBS-Public-Issues-Tracker) (3)
   - 
-- [mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) (376)
+- [mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) (378)
   - Independent NX2 emulator built from scratch for PS5. NOT a fork of Lichii or any Yuzu-derived project.
-- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2590)
+- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2591)
   - A Home Assistant Integration for Bambu Lab Printers
 
 
