@@ -42,7 +42,7 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/releases.svg" alt="Recent releases">
 
 
-- [terrateamio/action](https://github.com/terrateamio/action) ([v1.3.17](https://github.com/terrateamio/action/releases/tag/v1.3.17), today)
+- [terrateamio/action](https://github.com/terrateamio/action) ([v1.3.18](https://github.com/terrateamio/action/releases/tag/v1.3.18), today)
   - Terrateam Action
 - [kagent-dev/kagent](https://github.com/kagent-dev/kagent) ([v1.1.1](https://github.com/kagent-dev/kagent/releases/tag/v1.1.1), 6 days ago)
   - Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord
@@ -56,15 +56,15 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/stars.svg" alt="Recent starred projects">
 
 
-- [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) (11190)
+- [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) (11206)
   - A native macOS launcher built for productivity. Fast, lightweight, and open source.
 - [sagy101/celbound](https://github.com/sagy101/celbound) (1)
   - A self-hosted anime watchlist for one viewer. Track your progress, find where to watch your next episode across streaming services and sites you add, and discover new favorites with personalized recommendations.
 - [seregonwar/PBS-Public-Issues-Tracker](https://github.com/seregonwar/PBS-Public-Issues-Tracker) (3)
   - 
-- [mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) (378)
+- [mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) (379)
   - Independent NX2 emulator built from scratch for PS5. NOT a fork of Lichii or any Yuzu-derived project.
-- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2591)
+- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2597)
   - A Home Assistant Integration for Bambu Lab Printers
 
 
