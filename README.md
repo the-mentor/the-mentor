@@ -56,15 +56,15 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/stars.svg" alt="Recent starred projects">
 
 
-- [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) (11270)
+- [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) (11281)
   - A native macOS launcher built for productivity. Fast, lightweight, and open source.
 - [sagy101/celbound](https://github.com/sagy101/celbound) (1)
   - A self-hosted anime watchlist for one viewer. Track your progress, find where to watch your next episode across streaming services and sites you add, and discover new favorites with personalized recommendations.
 - [seregonwar/PBS-Public-Issues-Tracker](https://github.com/seregonwar/PBS-Public-Issues-Tracker) (3)
   - 
-- [mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) (409)
+- [mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) (410)
   - Independent NX2 emulator built from scratch for PS5. NOT a fork of Lichii or any Yuzu-derived project.
-- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2608)
+- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2607)
   - A Home Assistant Integration for Bambu Lab Printers
 
 
