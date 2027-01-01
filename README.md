@@ -42,9 +42,9 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
 <img src="https://raw.githubusercontent.com/the-mentor/the-mentor/main/.github/headings/releases.svg" alt="Recent releases">
 
 
-- [kagent-dev/kagent](https://github.com/kagent-dev/kagent) ([v0.10.8](https://github.com/kagent-dev/kagent/releases/tag/v0.10.8), 1 day ago)
+- [kagent-dev/kagent](https://github.com/kagent-dev/kagent) ([v0.10.8](https://github.com/kagent-dev/kagent/releases/tag/v0.10.8), 2 days ago)
   - Cloud Native Agentic AI | Discord: https://bit.ly/kagentdiscord
-- [terrateamio/action](https://github.com/terrateamio/action) ([v1.3.20](https://github.com/terrateamio/action/releases/tag/v1.3.20), 1 day ago)
+- [terrateamio/action](https://github.com/terrateamio/action) ([v1.3.20](https://github.com/terrateamio/action/releases/tag/v1.3.20), 2 days ago)
   - Terrateam Action
 - [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) ([v0.27.0](https://github.com/omnigent-ai/omnigent/releases/tag/v0.27.0), 1 week ago)
   - Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
@@ -62,9 +62,9 @@ Hello 👋 I'm Avri — architect, tech lead and DevOps engineer. Yesterday's cl
   - A self-hosted anime watchlist for one viewer. Track your progress, find where to watch your next episode across streaming services and sites you add, and discover new favorites with personalized recommendations.
 - [seregonwar/PBS-Public-Issues-Tracker](https://github.com/seregonwar/PBS-Public-Issues-Tracker) (3)
   - 
-- [mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) (408)
+- [mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) (409)
   - Independent NX2 emulator built from scratch for PS5. NOT a fork of Lichii or any Yuzu-derived project.
-- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2607)
+- [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) (2608)
   - A Home Assistant Integration for Bambu Lab Printers
 
 
